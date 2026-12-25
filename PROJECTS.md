@@ -23,7 +23,7 @@ last-updated: 2026-12-25
 
 **Key learnings:** Separate runtime logic from registries and schemas; make capabilities machine-readable; treat verification as a first-class concern.
 
-**GitHub:** [[../universal-ai-os]]
+**GitHub:** https://github.com/golensoperationteam-blip/universal-ai-os
 
 **Duration:** Not documented.
 
