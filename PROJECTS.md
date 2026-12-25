@@ -13,7 +13,7 @@ last-updated: 2026-12-25
 
 ## Universal AI OS
 
-**Description:** AI/agent-oriented orchestration and knowledge framework built around capabilities, planning, runtime execution, verification, ingestion, registries, schemas, and workflows.
+**Description:** AI/agent-oriented orchestration and knowledge framework built around capabilities, planning, verification, ingestion, registries, schemas, and workflow foundations.
 
 **Problem solved:** Provides a structured foundation for coordinating AI agents, tools, models, knowledge, workflows, and verification.
 
